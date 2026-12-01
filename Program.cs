@@ -64,6 +64,26 @@ namespace Week4Workshop
 
             int product2 = calc.Multiply(4);
             Console.WriteLine($"Multiply(4): {product2}");
+
+            // ===== Task 3 =====
+            Console.WriteLine("\n===== Task 3 =====");
+            ParameterDemo demo = new ParameterDemo();
+
+            //ref 
+            int number = 5;
+            Console.WriteLine($"Before Increase: {number}");
+            demo.Increase(ref number);
+            Console.WriteLine($"After Increase: {number}");
+
+            //out
+            demo.GetFullName(out string fullName);
+            Console.WriteLine($"Full Name: {fullName}");
+
+            //params
+            int total = demo.SumAll(1, 2, 3, 4, 5);
+            Console.WriteLine($"Sum of all numbers: {total}");
         }
+
+
     }
 }
