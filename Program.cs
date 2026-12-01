@@ -94,6 +94,40 @@ namespace Week4Workshop
 
             Console.WriteLine($"Player 1: {p1.playerName}, Level: {p1.level}, Health: {p1.health}");
             Console.WriteLine($"Player 2: {p2.playerName}, Level: {p2.level}, Health: {p2.health}");
+
+            // ===== task 5 =====
+            Console.WriteLine("\n===== Task 5 =====");
+
+            // Enum
+            Console.WriteLine("Enter a day type (Example: Sunday):");
+            string day  = Console.ReadLine() ?? "";
+
+            DayType type;
+            if (day == "Friday" || day == "Saturday")
+            {
+                type = DayType.weekend;
+                
+            }
+            else
+            {
+                type = DayType.weekday;
+            }
+            Console.WriteLine($"Day Type: {type}");
+
+            // Record
+            Book book1 = new Book("C# Basics", "John Smith", 500);
+
+            // with
+            Book book2 = book1 with { title = "Advanced C#", price = 800 };
+
+            
+            Console.WriteLine(book1);
+
+            // Deconstruct
+            var (title, author, price) = book2;
+            Console.WriteLine($"Title: {title}");
+            Console.WriteLine($"Author: {author}");
+            Console.WriteLine($"Price: {price}");
         }
 
 
