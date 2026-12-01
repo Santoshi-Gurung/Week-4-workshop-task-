@@ -30,6 +30,7 @@ namespace Week4Workshop
     {
         static void Main(string[] args)
         {
+            // ===== Task 1 =====
             // Object 1
             Student s1 = new Student();
             s1.name = "Ujwal";
@@ -48,6 +49,21 @@ namespace Week4Workshop
 
             // Static field lai class ko naam bata access garne
             Console.WriteLine($"College: {Student.collegeName}");
+
+            // ===== Task 2 =====
+            Console.WriteLine("\n===== Task 2 =====");
+            Calculator calc = new Calculator();
+
+            calc.PrintWelcome();
+
+            int sum = calc.Add(5, 3);
+            Console.WriteLine($"Add(5, 3): {sum}");
+
+            int product = calc.Multiply(4, 5);
+            Console.WriteLine($"Multiply(4, 5): {product}");
+
+            int product2 = calc.Multiply(4);
+            Console.WriteLine($"Multiply(4): {product2}");
         }
     }
 }
